@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:url" content="https://williamrallygroup.netlify.app/"/>
+  <meta property="og:title" content="Servicio Mecánico Integral | William Rally Group"/>
+  <meta property="og:description" content="Servicio Mecánico Integral cordobés, con gran trayectoria en el Rally Argentino."/>
+  <meta name="description" content="Servicio Mecánico Integral cordobés, con gran trayectoria en el Rally Argentino. Diagnosticamos y arreglamos tu vehículo con la mayor confianza y tecnología.">
+  <meta name="keywords" content="Servicio Mecanico, Taller de vehiculos, Service Vehicular, Taller mecanico, Reparacion automotriz, Rally Cordoba">
+  <title>William Rally Group</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#inicio" class="nav__logo">
+      <img src="img/logo.png" alt="William Rally Group">
+    </a>
+    <button class="nav__burger" id="burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#inicio" class="nav__link active">Inicio</a></li>
+      <li><a href="#servicios" class="nav__link">Servicios</a></li>
+      <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
+      <li><a href="#motores" class="nav__link">Motores</a></li>
+      <li><a href="#contacto" class="nav__link">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero__slides">
+      <div class="hero__slide active" style="background-image: url('img/backgroundInicio3.png')"></div>
+      <div class="hero__slide" style="background-image: url('img/backgroundInicio2.png')"></div>
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Córdoba · Argentina · Desde 1995</p>
+      <h1 class="hero__title">Servicio<br><span class="gold">Mecánico</span><br>Integral</h1>
+      <p class="hero__sub">Diagnosticamos y arreglamos tu vehículo con la mayor confianza y tecnología.</p>
+      <a href="#contacto" class="btn btn--gold">Sacar turno</a>
+    </div>
+    <div class="hero__scroll">
+      <span></span>
+    </div>
+    <div class="hero__dots">
+      <button class="hero__dot active" data-index="0"></button>
+      <button class="hero__dot" data-index="1"></button>
+    </div>
+  </section>
+
+  <!-- PILARES -->
+  <section class="pilares">
+    <div class="pilar">
+      <i class="fa-solid fa-trophy"></i>
+      <h3>Calidad</h3>
+      <p>Gran experiencia en el Rally cordobés.</p>
+    </div>
+    <div class="pilar">
+      <i class="fa-solid fa-handshake"></i>
+      <h3>Confianza</h3>
+      <p>Con los mejores proveedores de repuestos.</p>
+    </div>
+    <div class="pilar">
+      <i class="fa-solid fa-microchip"></i>
+      <h3>Tecnología</h3>
+      <p>Scanners computacionales de última generación.</p>
+    </div>
+    <div class="pilar">
+      <i class="fa-solid fa-scale-balanced"></i>
+      <h3>Honestidad</h3>
+      <p>Tu auto solo necesita lo justo y necesario.</p>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section" id="servicios">
+    <div class="section__header">
+      <span class="section__tag">Lo que hacemos</span>
+      <h2 class="section__title">Servicios</h2>
+    </div>
+
+    <div class="servicios__grid">
+      <div class="servicio__card">
+        <div class="servicio__img-wrap">
+          <img src="img/nosotros2.png" alt="Servicio de Mantenimiento">
+          <div class="servicio__img-overlay"></div>
+        </div>
+        <div class="servicio__body">
+          <span class="servicio__num">01</span>
+          <h3>Mantenimiento</h3>
+          <p>Cambio de correas, bombas, aceite, pastillas de freno, juntas, y mucho más. Te asesoramos con las mejores opciones según tu presupuesto, siempre con la mejor calidad.</p>
+        </div>
+      </div>
+
+      <div class="servicio__card">
+        <div class="servicio__img-wrap">
+          <img src="img/repRotura.png" alt="Reparación ante rotura">
+          <div class="servicio__img-overlay"></div>
+        </div>
+        <div class="servicio__body">
+          <span class="servicio__num">02</span>
+          <h3>Reparación ante rotura</h3>
+          <p>Atendemos todas las marcas y modelos del mercado argentino. Somos completamente francos respecto a lo que necesitás. Reemplazamos únicamente la pieza rota.</p>
+        </div>
+      </div>
+
+      <div class="servicio__card">
+        <div class="servicio__img-wrap">
+          <img src="img/escaner.png" alt="Evaluación computadora">
+          <div class="servicio__img-overlay"></div>
+        </div>
+        <div class="servicio__body">
+          <span class="servicio__num">03</span>
+          <h3>Diagnóstico por Scanner</h3>
+          <p>A través de scanners de última generación realizamos un diagnóstico completo de la computadora. Identificamos y corregimos fallas en múltiples sensores no detectables manualmente.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Marcas -->
+    <div class="marcas">
+      <p class="marcas__label">Atendemos todas las marcas</p>
+      <div class="marcas__list">
+        <span>Renault</span><span>Chevrolet</span><span>Peugeot</span>
+        <span>Volkswagen</span><span>Ford</span><span>Honda</span><span>Fiat</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section class="section section--dark" id="nosotros">
+    <div class="section__header">
+      <span class="section__tag">Quiénes somos</span>
+      <h2 class="section__title">Nuestra Historia</h2>
+    </div>
+
+    <div class="historia">
+      <div class="historia__item">
+        <div class="historia__img">
+          <img src="img/nosotros1.png" alt="Rally 1999 - Campeonato">
+        </div>
+        <div class="historia__text">
+          <span class="historia__year">1995</span>
+          <p>Fué el año en el que el taller se instaló en la ubicación actual. Desde entonces, no paramos de implementar mejoras. Ya desde los primeros años comenzamos preparando automóviles de competición para el Rally Cordobés.</p>
+        </div>
+      </div>
+
+      <div class="historia__item historia__item--rev">
+        <div class="historia__img">
+          <img src="img/nosotros4.png" alt="Equipo mecánico">
+        </div>
+        <div class="historia__text">
+          <span class="historia__year">1999 · 2003</span>
+          <p>Llegaron los tan ansiados campeonatos, tras un arduo trabajo de todo el equipo de competición y con miles de kilómetros de viaje a lo largo de todas las carreras. El esfuerzo y el conocimiento puestos en esos autos dieron sus frutos.</p>
+        </div>
+      </div>
+
+      <div class="historia__item">
+        <div class="historia__img">
+          <img src="img/nosotros3.png" alt="Campeonato Rally 2016">
+        </div>
+        <div class="historia__text">
+          <span class="historia__year">2016 · 2019</span>
+          <p>Gloriosos fueron los años en la década del 2010. Instalamos un elevador mecánico y conseguimos los campeonatos del Rally Provincial — 2016 con Matías Brenzoni y Federico Baratella, y 2019 con Javier y Darío Ramírez al mando.</p>
+        </div>
+      </div>
+
+      <div class="historia__cierre">
+        <blockquote>
+          "Competir en el Rally Cordobés supone lidiar con las sorpresas, ingeniar resoluciones creativas y rápidas, llevar al límite los diagnósticos. Experimentar todo esto nos deja un escalón por encima del resto."
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="section" id="testimonios">
+    <div class="section__header">
+      <span class="section__tag">Lo que dicen</span>
+      <h2 class="section__title">Opiniones</h2>
+    </div>
+    <div class="testimonios">
+      <div class="testimonio">
+        <div class="testimonio__stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <p class="testimonio__text">"Mi mecánico de siempre, excelente ser humano y mejor mecánico."</p>
+        <div class="testimonio__autor">
+          <strong>José Rodriguez</strong>
+          <span>@joseR</span>
+        </div>
+      </div>
+      <div class="testimonio">
+        <div class="testimonio__stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <p class="testimonio__text">"Excelente atención. Me diagnosticaron una falla en un sensor en cuestión de minutos."</p>
+        <div class="testimonio__autor">
+          <strong>Maximiliano Carreras</strong>
+          <span>@MaxiC</span>
+        </div>
+      </div>
+    </div>
+    <div class="testimonios__cta">
+      <a href="https://www.google.com/search?q=william+rally+group" target="_blank" class="btn btn--outline">
+        <i class="fa-brands fa-google"></i> Ver todas las opiniones en Google
+      </a>
+    </div>
+  </section>
+
+  <!-- MOTORES -->
+  <section class="section section--dark" id="motores">
+    <div class="section__header">
+      <span class="section__tag">Especialidad</span>
+      <h2 class="section__title">Armado de Motor</h2>
+    </div>
+
+    <div class="motores__grid">
+      <!-- Motor Regular -->
+      <div class="motor__panel">
+        <div class="motor__header">
+          <i class="fa-solid fa-gear"></i>
+          <div>
+            <span class="motor__tipo">Básico</span>
+            <h3>Motor Regular (de calle)</h3>
+          </div>
+        </div>
+        <p>Desarme completo del motor, verificado y medición de cilindros y cigüeñal. Rectificación si es necesario, colocación de pistones, revisión de válvulas, puesta a punto y verificado de fugas.</p>
+        <form class="motor__form" onsubmit="return false;">
+          <input type="text" placeholder="Nombre y apellido" required>
+          <input type="text" placeholder="Modelo del vehículo" required>
+          <input type="email" placeholder="Email" required>
+          <textarea placeholder="Especificaciones del motor"></textarea>
+          <div class="motor__form-btns">
+            <button type="submit" class="btn btn--gold">Enviar</button>
+            <button type="reset" class="btn btn--ghost">Limpiar</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Motor Rally -->
+      <div class="motor__panel motor__panel--rally">
+        <div class="motor__header">
+          <i class="fa-solid fa-flag-checkered"></i>
+          <div>
+            <span class="motor__tipo">Competición</span>
+            <h3>Motor Rally</h3>
+          </div>
+        </div>
+        <p>Puesta a punto bajo parámetros FIA: leva de competición, corrector de leva con comparador, ajuste fino para máximo torque y caballos. Balanceo de partes móviles para alta revolución.</p>
+        <form class="motor__form" onsubmit="return false;">
+          <input type="text" placeholder="Nombre y apellido" required>
+          <input type="text" placeholder="Modelo del vehículo" required>
+          <input type="text" placeholder="Categoría de Rally" required>
+          <input type="email" placeholder="Email" required>
+          <textarea placeholder="Especificaciones (motor, presupuesto, expectativas)"></textarea>
+          <div class="motor__form-btns">
+            <button type="submit" class="btn btn--gold">Enviar</button>
+            <button type="reset" class="btn btn--ghost">Limpiar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section" id="contacto">
+    <div class="section__header">
+      <span class="section__tag">Hablemos</span>
+      <h2 class="section__title">Sacá tu turno</h2>
+    </div>
+
+    <div class="contacto__grid">
+      <div class="contacto__redes">
+        <p>Comunicate con nosotros por nuestras redes sociales o envianos un mensaje directo.</p>
+        <div class="redes__links">
+          <a href="https://wa.me/+5493516534162" target="_blank" class="red__link red__link--wa">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>WhatsApp</span>
+          </a>
+          <a href="https://www.instagram.com/williamcompeticion/" target="_blank" class="red__link red__link--ig">
+            <i class="fa-brands fa-instagram"></i>
+            <span>Instagram</span>
+          </a>
+          <a href="https://www.facebook.com/william.lara.5243" target="_blank" class="red__link red__link--fb">
+            <i class="fa-brands fa-facebook"></i>
+            <span>Facebook</span>
+          </a>
+        </div>
+        <a href="https://goo.gl/maps/kLdKAVBGRqQvY9Zb9" target="_blank" class="contacto__ubicacion">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <span>N. Rodríguez Peña 3210, X5000 Córdoba</span>
+        </a>
+      </div>
+
+      <form class="contacto__form" onsubmit="return false;">
+        <input type="text" placeholder="Nombre y apellido" required>
+        <input type="text" placeholder="Modelo del vehículo" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Contanos tu problema"></textarea>
+        <div class="contacto__form-btns">
+          <button type="submit" class="btn btn--gold">Enviar mensaje</button>
+          <button type="reset" class="btn btn--ghost">Limpiar</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <img src="img/logo.png" alt="William Rally Group" class="footer__logo">
+      <div class="footer__cols">
+        <div>
+          <h4>Redes sociales</h4>
+          <a href="https://www.instagram.com/williamcompeticion/" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a>
+          <a href="https://www.facebook.com/william.lara.5243" target="_blank"><i class="fa-brands fa-facebook"></i> Facebook</a>
+          <a href="https://wa.me/+5493516534162" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        </div>
+        <div>
+          <h4>Ubicación</h4>
+          <a href="https://goo.gl/maps/kLdKAVBGRqQvY9Zb9" target="_blank">
+            <i class="fa-solid fa-map-location-dot"></i> N. Rodríguez Peña 3210, Córdoba
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__copy">
+      <hr>
+      <p>Todos los derechos reservados © 2025 · Diseño: <a href="https://www.linkedin.com/in/fernando-lara-/" target="_blank">Fernando Lara</a></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
